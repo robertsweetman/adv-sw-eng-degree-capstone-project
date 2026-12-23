@@ -2,4 +2,39 @@
 
 *[Who was this system built for? Mention the end customer and internal stakeholders]*
 
+<!--
+From the project proposal:
+
+[Project Summary > Scope]
+
+This project will provide a consistent, secure internal development platform for the client's application services. The organisation aims to become cloud native, but teams lack a shared approach and repeat decisions about deployment, CI/CD, repositories, naming, permissions and identity. (S1, S3, S16)
+
+[Stakeholder Specification > User stories > Business Stakeholders]
+
+- CTO
+- Cybersecurity Manager
+- Client Services Manager
+
+[Stakeholder Specification > User stories > Technical Stakeholders]
+
+- Business Technical architects
+- Application Developers
+-->
+
 *[Add [Use Case diagram](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-use-case-diagram/) showing the Actors and main Use Cases]*
+
+<!--
+From the project proposal:
+
+[Project Summary > Implementation Plan > Analysis and Business Case]
+
+A stakeholder workshop and user-story mapping will identify requirements; MoSCoW prioritisation targets project set-up within one working day. I will compare build, hire and buy options using capability mapping and a weighted decision matrix with stakeholder-agreed criteria, including security by default and avoiding vendor lock-in, then evaluate the decision method. (S18, K2)
+
+[Stakeholder Specification > Functional Requirements]
+
+- Apps must not deploy with High or Critical vulnerabilities
+
+[Stakeholder Specification > Non-functional Requirements]
+
+New projects should be able to be stood up within a day of receiving a requirements template.
+-->

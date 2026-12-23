@@ -2,8 +2,54 @@
 
 *[What worked well]*
 
+<!--
+From the project proposal:
+
+[Project Summary > Implementation Plan > Timescales and Success Measures]
+
+Success will be measured by time to first deployment, teams onboarded and security findings resolved. Benchmarks must confirm that no application deploys with a High or Critical vulnerability. A rollout review will capture what worked, why, and recommendations for future projects. (S18, S22)
+
+[Research Needs > Research methods (K18)]
+
+- **Review of vendor documentation and industry literature**, for breadth and established good practice
+- **Developer interviews**, to ground requirements in real user needs
+- **Proof-of-concept benchmarks**, where the documentary evidence is inconclusive
+
+I chose this mix rather than relying on a single source to reduce bias. I will evaluate how well each method worked in the final report.
+-->
+
 *[Did you manage to complete everything you set out to do?]*
 
+<!--
+From the project proposal:
+
+[Project Summary > Business Impact]
+
+Self-service reuse should reduce set-up time, cost and security risk versus bespoke builds. I will compare set-up effort and time to first deployment before and after adoption. (K1, K25)
+
+[Project Summary > Implementation Plan > Timescales and Success Measures]
+
+Success will be measured by time to first deployment, teams onboarded and security findings resolved. Benchmarks must confirm that no application deploys with a High or Critical vulnerability. A rollout review will capture what worked, why, and recommendations for future projects. (S18, S22)
+
+[Stakeholder Specification > Functional Requirements]
+
+- Apps must not deploy with High or Critical vulnerabilities
+
+[Stakeholder Specification > Non-functional Requirements]
+
+New projects should be able to be stood up within a day of receiving a requirements template.
+-->
+
 *[What would you change in the future?]*
+
+<!--
+From the project proposal:
+
+[Project Summary > Implementation Plan > Analysis and Business Case]
+
+A stakeholder workshop and user-story mapping will identify requirements; MoSCoW prioritisation targets project set-up within one working day. I will compare build, hire and buy options using capability mapping and a weighted decision matrix with stakeholder-agreed criteria, including security by default and avoiding vendor lock-in, then evaluate the decision method. (S18, K2)
+
+The business case will compare costs, benefits, payback and risks, and I will assess it against a cost-only comparison. The proposal will use digital tools and standard approaches described in Research Needs. Staff and supplier day rates and story points will inform estimates, with 10% contingency per phase. Azure DevOps and Cost Management will track actuals; MoSCoW trade-offs will address overruns, and estimates will be re-baselined after demos. (K4, K5, K15, S5)
+-->
 
 *[What’s next for the project?]*
