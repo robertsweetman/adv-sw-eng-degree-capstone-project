@@ -1,6 +1,4 @@
-# Summary
-
-*[Insert 500 word summary]*
+# Summary <!-- 500 word summary -->
 
 <!--
 From the project proposal:
