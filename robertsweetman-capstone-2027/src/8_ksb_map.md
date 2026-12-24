@@ -52,6 +52,17 @@
 | S19 | Implement software engineering projects using appropriate software engineering methods, approaches and techniques. | | | | | | | |
 | S22 | Evaluate learning points arising from software engineering work undertaken on a project including use of methods, analysis undertaken, selection of approach and the outcome achieved, in order to identify both lessons learnt and recommendations for improvements to future projects. | | | | | | | |
 
+<!--
+[NOTE - S14]
+
+The report template's wording is used in the table above and takes precedence over the proposal's:
+
+- Report template: "Analyse a business problem to identify the role of digital and technology solutions."
+- Proposal: "Research, investigate, and evaluate innovative technologies or approaches in the development of a digital and technology solution."
+
+The template's S14 is the same as S1, so map both to the same sections.
+-->
+
 | ID | Behaviour | Introduction | Project Scope | Project Plan | Analysis and Problem Solving | Research and Findings | Project Outcomes | Recommendations and Conclusion |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | B3 | Acts with integrity with respect to ethical, legal and regulatory requirements ensuring the protection of personal data, safety and security. | | | | | | | |

@@ -28,6 +28,15 @@ I will compare the chosen platform design with alternatives such as Azure Verifi
 - **Proof-of-concept benchmarks**, where the documentary evidence is inconclusive
 
 I chose this mix rather than relying on a single source to reduce bias. I will evaluate how well each method worked in the final report.
+
+[NOTE - S14]
+
+The S14 tag above uses the proposal's wording. The report template's wording takes precedence:
+
+- Report template: "Analyse a business problem to identify the role of digital and technology solutions."
+- Proposal: "Research, investigate, and evaluate innovative technologies or approaches in the development of a digital and technology solution."
+
+Don't rely on this extract for S14. Evidence S14 through the business problem analysis in Introduction, Project Scope, and Planning and Analysis.
 -->
 
 *[Include any additional software, tools, documentation or ways of working that you had to take into consideration to complete the project]*

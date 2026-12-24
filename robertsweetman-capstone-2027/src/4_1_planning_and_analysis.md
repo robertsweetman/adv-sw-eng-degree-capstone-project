@@ -19,6 +19,15 @@ This project will provide a consistent, secure internal development platform for
 
 - Business Technical architects
 - Application Developers
+
+[NOTE - S14]
+
+The report template's wording takes precedence over the proposal's:
+
+- Report template: "Analyse a business problem to identify the role of digital and technology solutions."
+- Proposal: "Research, investigate, and evaluate innovative technologies or approaches in the development of a digital and technology solution."
+
+The template's S14 is the same as S1, so the business problem analysis above is evidence for both. Tag it S1 and S14.
 -->
 
 *[Add [Use Case diagram](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-use-case-diagram/) showing the Actors and main Use Cases]*

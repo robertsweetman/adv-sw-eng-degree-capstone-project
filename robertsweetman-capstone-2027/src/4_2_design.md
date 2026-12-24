@@ -18,6 +18,15 @@ Architecture diagrams, Terraform state and plan diffs, scan reports and pipeline
 - Architecture Decision Records (ADRs)
 - `terraform plan` outputs from a proof-of-concept
 - Azure Pricing Calculator for running-cost estimates (K4)
+
+[NOTE - S14]
+
+The S14 tag above uses the proposal's wording. The report template's wording takes precedence:
+
+- Report template: "Analyse a business problem to identify the role of digital and technology solutions."
+- Proposal: "Research, investigate, and evaluate innovative technologies or approaches in the development of a digital and technology solution."
+
+Don't rely on this extract for S14. Evidence S14 through the business problem analysis in Introduction, Project Scope, and Planning and Analysis.
 -->
 
 *[Explain any [design patterns](https://medium.com/educative/the-7-most-important-software-design-patterns-d60e546afb0e) that were followed]*

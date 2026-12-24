@@ -12,6 +12,15 @@ This project will provide a consistent, secure internal development platform for
 [Project Summary > Business Impact]
 
 Reusable scaffolding, Azure DevOps templates, scoped CI/CD pipelines and Terraform modules adapted from existing infrastructure will give teams a secure starting point. Guardrails will cover networking, naming, access, managed identities and security; pipelines will run SonarQube static analysis and Trivy vulnerability scans. (K1, K25, K26, S5, B3)
+
+[NOTE - S14]
+
+The report template's wording takes precedence over the proposal's:
+
+- Report template: "Analyse a business problem to identify the role of digital and technology solutions."
+- Proposal: "Research, investigate, and evaluate innovative technologies or approaches in the development of a digital and technology solution."
+
+The template's S14 is the same as S1, so the business problem analysis above is evidence for both. Tag it S1 and S14.
 -->
 
 *[How were these focuses agreed upon?]*

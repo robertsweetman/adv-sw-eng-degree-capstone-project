@@ -26,4 +26,13 @@ I will compare the design and evaluation methods with alternatives documented in
 [Stakeholder Specification > Functional Requirements]
 
 - Apps must not deploy with High or Critical vulnerabilities
+
+[NOTE - S14]
+
+The S14 tag above uses the proposal's wording. The report template's wording takes precedence:
+
+- Report template: "Analyse a business problem to identify the role of digital and technology solutions."
+- Proposal: "Research, investigate, and evaluate innovative technologies or approaches in the development of a digital and technology solution."
+
+Don't rely on this extract for S14. Evidence S14 through the business problem analysis in Introduction, Project Scope, and Planning and Analysis.
 -->

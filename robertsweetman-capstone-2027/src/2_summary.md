@@ -24,4 +24,13 @@ A platform approach removes duplicated work and makes security the default. (S17
 The project will take ten weeks: two for research, options appraisal and sign-off; six for implementation in Scrum sprints; and two for rollout, feedback and lessons learned. (K15)
 
 Success will be measured by time to first deployment, teams onboarded and security findings resolved. Benchmarks must confirm that no application deploys with a High or Critical vulnerability. A rollout review will capture what worked, why, and recommendations for future projects. (S18, S22)
+
+[NOTE - S14]
+
+The report template's wording takes precedence over the proposal's:
+
+- Report template: "Analyse a business problem to identify the role of digital and technology solutions."
+- Proposal: "Research, investigate, and evaluate innovative technologies or approaches in the development of a digital and technology solution."
+
+The template's S14 is the same as S1, so the business problem analysis above is evidence for both. Tag it S1 and S14.
 -->
