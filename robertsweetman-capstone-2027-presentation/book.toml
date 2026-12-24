@@ -1,0 +1,19 @@
+[book]
+title = "2027 Capstone Project Presentation - Robert Sweetman"
+authors = ["Robert Sweetman"]
+language = "en"
+
+[build]
+extra-watch-dirs = ["images"]
+
+[preprocessor]
+
+[preprocessor.mermaid]
+command = "mdbook-mermaid"
+
+[output]
+
+[output.html]
+default-theme = "Rust"
+no-section-label = true
+additional-js = ["mermaid.min.js", "mermaid-init.js"]
