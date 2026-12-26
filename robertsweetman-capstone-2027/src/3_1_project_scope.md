@@ -56,3 +56,9 @@ New projects should be able to be stood up within a day of receiving a requireme
 -->
 
 *[What is out of scope for the project?]*
+
+## Out of Scope
+
+### Manually deployed Azure resources.
+
+There was a discussion about using the 'strangler pattern' (REF:) to slowly absorb legacy resources into IaC but we couldn't accomodate this effort into the time available.

@@ -23,4 +23,6 @@ The S14 tag above uses the proposal's wording. The report template's wording tak
 Don't rely on this extract for S14. Evidence S14 through the business problem analysis in Introduction, Project Scope, and Planning and Analysis.
 -->
 
+TODO: Strangler pattern quote
+
 End of Report

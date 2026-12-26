@@ -2,6 +2,10 @@
 
 *[Explain how your code was pushed live/to a test environment]*
 
+## Continuous Integration
+
+## Continuous Deployment
+
 <!--
 From the project proposal:
 
