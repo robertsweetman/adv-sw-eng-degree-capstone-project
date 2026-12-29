@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"path": "../../../az-platform-core-sub-iac"
+		},
+		{
+			"path": "../../../icm-architect"
+		}
+	],
+	"settings": {}
+}
