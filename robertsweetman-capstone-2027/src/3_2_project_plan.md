@@ -29,9 +29,10 @@ Scrum supports iterative delivery and early team feedback. Azure DevOps will tra
 
 | Stakeholder | Role | Responsibilities |
 | --- | --- | --- |
-| | | |
-| | | |
-| | | |
+| Consultant 1 | Senior DevOps Engineer | Deliver the IaC solution |
+| Consultant 2 | Azure Solutions Architect | Ensure technical architecture is sound |
+| Client IT | Sign off on functionality | Ensure the solution meets the brief |
+| Client Security | Security reviewer | Ensure the solution is implemented securely |
 
 <!--
 From the project proposal:

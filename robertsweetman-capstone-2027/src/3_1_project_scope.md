@@ -2,6 +2,27 @@
 
 *[What is your project focus?]*
 
+The core business deliverable is an IaC 'Platform' layer responsible for automated delivery of the following: -
+
+- A new ADO project (Azure DevOps) per service
+- Establishes which users are admins of the ADO project
+- An Azure cloud subscription per service environment (i.e. ?-dev/tst/prd)
+- Azure DevOps service connections per subscription
+- A Managed DevOps pool per service environment
+  - Changes are scoped to a single environment from a single pipeline
+- Terraform CI/CD pipelines are provided ready to use from templates
+  - Includes automated configuration checking security tools
+- Terraform back-end state file per service environment
+  - So application teams can work on application infrastructure safely
+- Virtual Network per service environment
+  - Created at the Platform level to avoid network issues and conflicts
+
+With this in place an Application Team can be handed a 'ready to use' environment into which they can deliver their service _without_ having to re-invent the same approach.
+
+Each new team not only saves 4 weeks in 'getting started' but also inherits a best practice approach with clear boundaries as to what is and isn't their responsibility to create or manage.
+
+TODO: Note about networking issues previously and now that VNet peering needs to go through the hub and out through the firewall it's subject to networking and security scrutiny where this wasn't necessarily the case before.
+
 <!--
 From the project proposal:
 
@@ -61,4 +82,4 @@ New projects should be able to be stood up within a day of receiving a requireme
 
 ### Manually deployed Azure resources.
 
-There was a discussion about using the 'strangler pattern' (REF:) to slowly absorb legacy resources into IaC but we couldn't accomodate this effort into the time available.
+There was a discussion about using the 'strangler pattern' (REF: https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig) to slowly absorb legacy resources into IaC but we couldn't accomodate this effort into the time available.

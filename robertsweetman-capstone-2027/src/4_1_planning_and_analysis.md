@@ -2,6 +2,11 @@
 
 *[Who was this system built for? Mention the end customer and internal stakeholders]*
 
+The internal development platform was created to support client and consultancy development teams building services, often using AI, but who lacked a consistent repeatable approach to deploying and hosting those services.
+
+
+
+
 <!--
 From the project proposal:
 
