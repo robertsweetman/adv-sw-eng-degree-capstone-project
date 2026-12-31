@@ -2,6 +2,32 @@
 
 *[Outline the potential challenges that you that have been raised/will encounter undertaking the project]*
 
+## Organisational Change
+
+Before embarking on any organisational change we first need to understand its current state. As this is a DevOps led change we can use the DevOps maturity model to understand the client's starting point.
+(REF: https://spacelift.io/blog/devops-maturity-model)
+
+Analysing the existing processes and automation we discovered: -
+
+- Application workloads, virtual machine and infrastructure deployed manually
+  - Infrastructure as Code is a foreign concept
+- CI/CD pipelines don't exist
+  - No automated checking or security analysis carried out before resources are deployed
+- The organisational change process follows ITIL v3 from the early 2010's which seeks to manage change, rather than facilitate it like ITIL v4 (REF: https://www.itil.org.uk/blog/itil-v3-itil-v4)
+  - Heavyweight change process introduces delays into all new initiatives (REF: https://octopus.com/blog/change-advisory-boards-dont-work)
+
+This puts the organisation firmly in the Inital level (1) of the DevOps Maturity model. We aim to get the organisation to Defined (Level 3) for any new service requirements.
+
+The challenge will be to educate the business as to the benefits of Infrastructure as Code, modern DevOps practices and automated deployment checks. Overall we have to implement the 5 pillars of change (REF: https://changespecialists.co.uk/5-pillars-you-need-to-create-lasting-change/) via these methods
+
+1. Leadership commitment - Senior Team need to support the initiative by publically stating their commitment in public and private. Leadership are the escalation path for team members who do not follow the new process
+2. Employee Engagement - Those implementing the platform need to carry out education and training sessions with the client time and internal teams
+3. Effective Communication - Ensure that all stakeholders understand the business benefits as they're being rolled out and why it helps them
+4. Integrated Change Management - rolling the Infrastructure as Code (IaC) process 
+
+
+
+
 <!--
 From the project proposal:
 
