@@ -4,21 +4,25 @@
 
 ## Azure DevOps Integration
 
-Running ADO pipelines can be done one of three ways (REF: link to page here): -
+DO pipelines can be run in multiple ways (REF: https://prcode.co.uk/2026/02/11/choosing-azure-devops-agents/): -
 
 **Microsoft-hosted agents** couldn't be granted persistent network access to Azure keyvault so in order to pull secrets from these the pipeline _very briefly_ disabled individual keyvault's firewalls via the az command line, read the values and re-enabled it.
 
 In another project a **self hosted runner** had been created inside the subscriptions VNet/subnect but the VM wasn't being patched or updated. It was also only accessible via a bastion host (REF: what is bastion) incurring an additional (REF: cost) per month just to get on one machine
 
-**Managed DevOps pools** were added to the Platform IaC because these can be included in a subnet, given access to keyvaults via private endpoints and they're ephemeral so don't need managing or purchasing of minutes to run them.
+**Managed DevOps pools** (REF: https://learn.microsoft.com/en-us/azure/devops/managed-devops-pools/overview?view=azure-devops#benefits) were added to the Platform IaC because these can be included in a subnet, given access to keyvaults via private endpoints and they're ephemeral so don't need managing or purchasing of minutes to run them.
 
 Imortantly these also use Workload Identity Federation (WIF) not service connections for authentication so we wouldn't have the overhead of managing service principals & their certificates, futher increasing security.
 
+Managed DevOps pools were chosen as the most secure, flexible option with the least management overhead.
+
 ## VNet Management
 
-An issue occurred earlier in the discovery phase where Team A requested some VNet's be created manually for a project. Unfortunately these IP ranges conflicted with legacy 'on-prem' VM's so network traffic wasn't getting routed to the correct destination.
+An issue occurred earlier in the discovery phase where a development requested some VNet's be created manually in Azure for a project. Unfortunately these IP ranges conflicted with legacy 'on-prem' VM's so network traffic wasn't getting routed to the correct destination.
 
-To avoid this in future all IaC ownership of VNet ranges was rolled into the 'Platform' layer so that each subscription picked from a large conceptual 'dev/tst/prd/dr' IP range.
+To avoid this in future all IaC ownership of VNet ranges was rolled into the 'Platform' layer so that each subscription picked from a large conceptual 'dev/tst/prd/dr' IP range that was pre-selected by the networking team.
+
+Terraform validation was added so that VNets can't be created in code outside these allowed ranges.
 
 
 

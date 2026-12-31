@@ -2,6 +2,12 @@
 
 *[What worked well]*
 
+## What worked well
+
+New service development teams did indeed manage to get off the ground and deploying code within 24 hrs of filling out a service request for an environment. This achieved the main goal of the project.
+
+The addition of pipeline security checks (Trivy) in the code templates means that inexperienced developers aren't able to deploy miss-configured objects. 
+
 <!--
 From the project proposal:
 
@@ -53,3 +59,14 @@ The business case will compare costs, benefits, payback and risks, and I will as
 -->
 
 *[What’s next for the project?]*
+
+## Future Enhancement
+
+### Increased use of AI in the scaffolding of the application repositories
+
+(REF: Jake Van Clief - ICM framework repo link goes here)
+
+### Deploy Azure 'guardrails or whatever they're called' here
+
+Prevent Layer 2 managed identities and users from deploying certain object types
+

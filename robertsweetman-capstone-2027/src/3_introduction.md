@@ -1,8 +1,8 @@
 # Introduction
 
-*[Introduction to role on project at XXX company]*
+As the Senior DevOps engineer on the client project my role was to ensure that the IaC code was well constructed, followed an easy to understand pattern and wouldn't lead us into a technical or conceptual dead-end.
 
-*[Overview of current status and problem being solved]*
+We're leaning on more than a decade of DevOps methodology and practice to implement a platform on which services can be implemented securely and repeatably.
 
 <!--
 From the project proposal:

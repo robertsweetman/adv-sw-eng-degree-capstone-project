@@ -12,4 +12,4 @@ command = "mdbook-mermaid"
 [output.html]
 default-theme = "Rust"
 no-section-label = true
-additional-js = ["mermaid.min.js", "mermaid-init.js"]
+additional-js = ["mermaid.min.js", "mermaid-init.js", "hcl-highlight.js"]

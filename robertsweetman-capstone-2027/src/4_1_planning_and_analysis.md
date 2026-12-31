@@ -4,6 +4,10 @@
 
 The internal development platform was created to support client and consultancy development teams building services, often using AI, but who lacked a consistent repeatable approach to deploying and hosting those services.
 
+Executive stakeholders included the client CTO, Cybersecurity Manager, Client Services Team leaders and our Consultancy Client managers.
+
+Users are development teams the client runs internally and my other colleagues also delivering services or migrating legacy workloads from on-prem to the Azure tenant.
+
 
 
 
