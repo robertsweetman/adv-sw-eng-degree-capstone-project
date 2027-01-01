@@ -4,7 +4,7 @@
 
 ## Azure DevOps Integration
 
-DO pipelines can be run in multiple ways (REF: https://prcode.co.uk/2026/02/11/choosing-azure-devops-agents/): -
+ADO pipelines can be run in multiple ways (REF: https://prcode.co.uk/2026/02/11/choosing-azure-devops-agents/): -
 
 **Microsoft-hosted agents** couldn't be granted persistent network access to Azure keyvault so in order to pull secrets from these the pipeline _very briefly_ disabled individual keyvault's firewalls via the az command line, read the values and re-enabled it.
 
@@ -18,12 +18,15 @@ Managed DevOps pools were chosen as the most secure, flexible option with the le
 
 ## VNet Management
 
-An issue occurred earlier in the discovery phase where a development requested some VNet's be created manually in Azure for a project. Unfortunately these IP ranges conflicted with legacy 'on-prem' VM's so network traffic wasn't getting routed to the correct destination.
+An issue occurred earlier in the discovery phase where an application owner requested some VNet's be created manually in Azure for a project. Unfortunately these IP ranges conflicted with legacy 'on-prem' VM's so network traffic wasn't getting routed to the correct destination.
 
 To avoid this in future all IaC ownership of VNet ranges was rolled into the 'Platform' layer so that each subscription picked from a large conceptual 'dev/tst/prd/dr' IP range that was pre-selected by the networking team.
 
 Terraform validation was added so that VNets can't be created in code outside these allowed ranges.
 
+## Issues with Private Endpoint Resolution
+
+At the initial stage of the overall client engagement using Private Endpoints (PE's) to connect securely to resources in Azure didn't work properly. 
 
 
 <!--

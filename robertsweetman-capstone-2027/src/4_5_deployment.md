@@ -2,9 +2,27 @@
 
 *[Explain how your code was pushed live/to a test environment]*
 
+Using the Azure DevOps Service Connection which relied on the User Assigned Managed Identity, each environment (subscription) got it's own scoped deployment pipeline using Terraform.
+
+Terraform is Hashicorp's declarative language (REF: link to Terraform) a domain specific language for IaC. 
+
 ## Continuous Integration
 
+Terraform pipelines have several ways to check what's being proposed: -
+
+- Trivy, security checking and miss-configuration versus best practice (REF: link to Trivy here)
+- TFLint, linter for terraform code and style (formatting checks)
+- Terraform.Test, runs tests using mocks to check output is correct without actual deployment
+- Terraform Plan, produces a human readable plan of what's about to happen at the 'apply' stage.
+
+Terraform Plan output's a view of what resources will be changed (and how), whether any of them will be deleted or provides a list of new resources with their configuration.
+
 ## Continuous Deployment
+
+The 'deployment' part of a Terraform pipeline creates a plan for review, has an environmental 'stage gate' in ADO to prevent deploying un-reviewed changes into the Azure subscription and a final 'apply' stage - the Deployment part.
+
+The 'deployment' stage is at the end of the CI/CD chain and cannot be reached if the security checking (Trivy) stage of the pipeline returns a High or Critical miss-configuration issue.
+
 
 <!--
 From the project proposal:
