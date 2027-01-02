@@ -41,6 +41,49 @@ The template's S14 is the same as S1, so the business problem analysis above is 
 
 *[Add [Use Case diagram](https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-use-case-diagram/) showing the Actors and main Use Cases]*
 
+```mermaid
+flowchart LR
+    AppTeam["«actor»<br/>Application team"]
+    Approver["«actor»<br/>Change approver"]
+    Platform["«actor»<br/>Platform engineer"]
+    Network["«actor»<br/>Network team"]
+
+    subgraph IDP["Internal development platform"]
+        UC1(["Request new environments"])
+        UC9(["Develop and deploy workload"])
+        UC2(["Approve platform change"])
+        UC3(["Create ADO project and repository"])
+        UC4(["Vend Dev / Test / Prod subscriptions"])
+        UC7(["Scaffold application repository and pipelines"])
+        UC8(["Connect spoke VNet to the hub"])
+        UC10(["Pass validation and security scans"])
+        UC5(["Allocate spoke VNet and agent pool"])
+        UC6(["Create deployment identity, Terraform<br/>backend and OIDC service connection"])
+    end
+
+    AppTeam --- UC1
+    AppTeam --- UC9
+    Approver --- UC2
+    Platform --- UC3
+    Platform --- UC4
+    Platform --- UC7
+    Network --- UC8
+
+    UC9 -. "«include»" .-> UC10
+    UC4 -. "«include»" .-> UC5
+    UC4 -. "«include»" .-> UC6
+
+    %% Invisible links keep every actor-facing use case in the middle column
+    UC1 ~~~ UC10
+    UC2 ~~~ UC10
+    UC3 ~~~ UC5
+    UC7 ~~~ UC6
+    UC8 ~~~ UC6
+
+    classDef actor fill:none,stroke:none,font-weight:bold
+    class AppTeam,Approver,Platform,Network actor
+```
+
 <!--
 From the project proposal:
 

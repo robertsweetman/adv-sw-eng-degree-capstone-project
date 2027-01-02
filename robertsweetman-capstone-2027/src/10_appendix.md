@@ -110,3 +110,4 @@ This converts each CIDR into a numeric range, flags any spokes not fully inside 
 
 ADO - Azure DevOps (link?)
 IaC - Infrastructure as Code (Definition?)
+PE  - Private Endpoint

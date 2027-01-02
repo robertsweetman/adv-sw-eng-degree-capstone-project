@@ -26,7 +26,9 @@ Terraform validation was added so that VNets can't be created in code outside th
 
 ## Issues with Private Endpoint Resolution
 
-At the initial stage of the overall client engagement using Private Endpoints (PE's) to connect securely to resources in Azure didn't work properly. 
+At the initial stage of the overall client engagement Private Endpoints (PE's) used to connect securely to resources in Azure didn't work properly. We discovered this was because the client was using a Custom DNS approach combining Azure DNS with "on-prem" DNS servers that din't have the necessary forwarders to allow private endpoints for certain resources to resolve... A Change Request was raised to add the necessary conditional forwarders to the domain controllers which fixed this problem. 
+
+## 
 
 
 <!--

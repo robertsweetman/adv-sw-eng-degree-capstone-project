@@ -66,14 +66,16 @@ The business case will compare costs, benefits, payback and risks, and I will as
 
 (REF: Jake Van Clief - ICM framework repo link goes here)
 
-### Deploy Azure policies to prevent miss-configured object types
+### Replace Owner on the application deployment identities with a custom role
 
 (REF: https://learn.microsoft.com/en-us/azure/governance/policy/overview)
 
 Prevent Layer 2 managed identities and users from deploying certain object types, for example prohibit the application layer subscriptions from having VNet's created there because architecturally this would go against the 'platform' owning & managing these.
 
+We create a custom role with Owner-like rights, but add `NotActions` for `Microsoft.Network/virtualNetworks/write` and `/delete`. Creating subnets (virtualNetworks/subnets/write) and joining them (subnets/join/action) are separate permissions, so the app team keeps control of its own subnets
+
 ### Replace the CAB with PR's and code review
 
 A key feature that's not being utilised within ADO is bringing non-programmers into the IaC deployment process. This means key architectural decisions are duplicated in order to go through the organisations Change Advisory Board (CAB) which introduces delays for the development teams attempting to progress service delivery.
 
-Changes to IaC should be done via pull requests on the actual codebase where people can comment and not some external bi-weekly meeting. (REF: https://dora.dev/capabilities/streamlining-change-approval/?googsrc=ai-uk#common-pitfalls-in-change-approval-processes)
+Changes to IaC should be done via pull requests on the actual codebase where people can comment and not some external bi-weekly meeting. (REF: https://dora.dev/capabilities/streamlining-change-approval/#common-pitfalls-in-change-approval-processes)

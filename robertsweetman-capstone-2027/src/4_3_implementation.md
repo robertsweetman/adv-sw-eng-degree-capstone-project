@@ -14,6 +14,8 @@ Reusable scaffolding, Azure DevOps templates, scoped CI/CD pipelines and Terrafo
 
 *[How were code reviews carried out?]*
 
+
+
 <!--
 From the project proposal:
 

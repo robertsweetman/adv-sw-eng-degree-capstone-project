@@ -2,6 +2,8 @@
 
 *[How do you plan to maintain this project?]*
 
+
+
 <!--
 From the project proposal:
 
@@ -11,3 +13,7 @@ Architecture diagrams, Terraform state and plan diffs, scan reports and pipeline
 -->
 
 *[How is it being monitored?]*
+
+The Internal Development Platform is an infrastructure factory (REF: https://en.wikipedia.org/wiki/Factory_method_pattern) that delivers an outcome - a set of scaffolding for other teams to use.
+
+Running a successful `Terrafom Apply` shows a list of all the newly created resources in the Azure tenant and it's at this point any deploymet failures come to light.
