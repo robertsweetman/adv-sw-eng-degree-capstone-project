@@ -1,6 +1,6 @@
 # Introduction
 
-As the Senior DevOps engineer on the client project my role was to ensure that the IaC code was well constructed, followed an easy to understand pattern and wouldn't lead us into a technical or conceptual dead-end.
+As the Senior DevOps engineer on the client project my role was to ensure that the IaC code was well constructed, followed easy to understand patterns and wouldn't stick us into a technical or conceptual dead-end.
 
 We're leaning on more than a decade of DevOps methodology and practice to implement a platform on which services can be implemented securely and repeatably.
 

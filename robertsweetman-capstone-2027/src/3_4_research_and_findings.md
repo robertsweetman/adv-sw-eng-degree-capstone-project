@@ -28,8 +28,13 @@ Terraform validation was added so that VNets can't be created in code outside th
 
 At the initial stage of the overall client engagement Private Endpoints (PE's) used to connect securely to resources in Azure didn't work properly. We discovered this was because the client was using a Custom DNS approach combining Azure DNS with "on-prem" DNS servers that din't have the necessary forwarders to allow private endpoints for certain resources to resolve... A Change Request was raised to add the necessary conditional forwarders to the domain controllers which fixed this problem. 
 
-## 
+## Application Security groups all manually created
 
+This is a huge issue for any sort of disaster recovery because while resources could be stood up easily from IaC being re-deployed each apps permission structure has previously been created "as needed" by hand.
+
+It took a while to discover a way to extend the service connection's (deployers) managed identity permission to create security groups without giving it overly broad scope permissions like `Application.ReadWrite.All`.
+
+By granting permissions only to the apps the deployer managed identity is owner of in a particular subscription it can't be used to make changes "horizontally" over applications elsewhere in the Azure tenant.
 
 <!--
 From the project proposal:

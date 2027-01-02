@@ -45,6 +45,16 @@ sequenceDiagram
     App->>Az: Merge to main: fmt, TFLint, Checkov, plan,<br/>approval, then apply
 ```
 
+Figure: 
+
+## Code patterns
+
+The whole repo is basically a **factory pattern** that takes a single input and delivers a range of resources all based on templates.
+
+Terraform uses 'modules' (REF: https://developer.hashicorp.com/terraform/language/modules) which can be thought of as libraries or functions in other languages. This ensures infrastructure resources are created in the same way.
+
+Microsoft also publish `Azure Verified Modules` with the goal of setting the standards for what a good Infrastructure-as-Code module looks like. We've encouraged developers to use there where appropriate, rather than re-inventing their own wheel.
+
 <!--
 From the project proposal:
 

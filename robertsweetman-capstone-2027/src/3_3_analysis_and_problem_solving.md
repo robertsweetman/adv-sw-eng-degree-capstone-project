@@ -11,7 +11,7 @@ Analysing the existing processes and automation we discovered: -
 
 - Application workloads, virtual machine and infrastructure deployed manually
   - Infrastructure as Code is a foreign concept
-- CI/CD pipelines don't exist
+- No CI/CD pipelines
   - No automated checking or security analysis carried out before resources are deployed
 - The organisational change process follows ITIL v3 from the early 2010's which seeks to manage change, rather than facilitate it like ITIL v4 (REF: https://www.itil.org.uk/blog/itil-v3-itil-v4)
   - Heavyweight change process introduces delays into all new initiatives (REF: https://octopus.com/blog/change-advisory-boards-dont-work)
